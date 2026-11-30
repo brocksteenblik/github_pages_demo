@@ -12,6 +12,8 @@ website:
         text: A Beginner's Guide to Understanding Neural Networks
       - href: Data_Aquisition_Blog.qmd
         text: Data Acquisition Blog
+      - href: Book_Reflection_Blog.qmd
+        text: Book Reflection Blog
 
 format:
   html:

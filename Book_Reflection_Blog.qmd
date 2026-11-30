@@ -1,0 +1,6 @@
+---
+title: "Book Reflection Blog"
+format: html
+---
+## Introduction
+I read "Unmasking AI" by Dr. Joy Buolamwini. It was very very good :)
