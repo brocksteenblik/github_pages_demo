@@ -26,3 +26,22 @@ Brainstorming:
 
 4. What ideas did you question, disagree with, or find incomplete, and why?
     - I felt a little bit confused why being included in some one-to-many matching AI models was harmful. I understand that the models would need to include one's biometric data in a model for the sake of matching, but I'm still not sure if said biometric data gets added to training data when one's face is scanned.
+
+
+My Blog Post should:
+
+- identify the book and its author;
+
+- refer to specific chapters, examples, or passages;
+
+- make meaningful connections to data science;
+
+- include concrete personal reflection;
+
+- distinguish the author’s ideas from your own;
+
+- be written for an educated general audience;
+
+- use appropriate citations or links for quotations and specific ideas;
+
+- be published on your GitHub Pages website.
